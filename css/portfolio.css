@@ -9,7 +9,9 @@
 @media print{.site-header,.site-footer,.skip-link,.case-sidebar nav,.print-button,.button-row,.case-bottom,.catalogue-controls{display:none!important}.wrap{width:100%}.page-hero,.section-tint{background:white}.page-hero{padding:0 0 22px}.page-hero h1{font-size:30pt}.page-intro{font-size:12pt}.case-layout{display:block;padding:20px 0}.case-sidebar{position:static;border-bottom:1px solid #bbb;padding-bottom:20px;margin-bottom:25px}.case-section{break-inside:avoid}.case-section p{font-size:11pt}.original-notes:not([open]){display:none}.original-notes[open]{background:white}.archival-text{font-size:9pt}.section{padding-block:25px}a{text-decoration:none;color:inherit}.project-card{break-inside:avoid}.hero{padding-top:0}.portrait-panel{display:none}.hero-grid{display:block}.hero h1{font-size:40pt}}
 
 /* Keep the original portrait clear and leave room above the caption. */
+/* .portrait{object-fit:contain;mix-blend-mode:normal;bottom:38px} */
 .portrait{object-fit:contain;mix-blend-mode:normal;bottom:38px}
+@media(min-width:861px){.portrait{bottom:58px}}
 .section[id],.case-section{scroll-margin-top:16px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .hero-copy,.portrait-panel{min-width:0}
